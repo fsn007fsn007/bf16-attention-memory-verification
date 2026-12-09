@@ -1,0 +1,785 @@
+{
+  "reduced_tests": [
+    {
+      "p": 1,
+      "B": 1,
+      "n": 1,
+      "count": 3,
+      "maxstates": 2,
+      "maxintervals": 1
+    },
+    {
+      "p": 1,
+      "B": 1,
+      "n": 2,
+      "count": 5,
+      "maxstates": 4,
+      "maxintervals": 1
+    },
+    {
+      "p": 1,
+      "B": 1,
+      "n": 3,
+      "count": 7,
+      "maxstates": 7,
+      "maxintervals": 1
+    },
+    {
+      "p": 1,
+      "B": 2,
+      "n": 1,
+      "count": 5,
+      "maxstates": 4,
+      "maxintervals": 1
+    },
+    {
+      "p": 1,
+      "B": 2,
+      "n": 2,
+      "count": 9,
+      "maxstates": 6,
+      "maxintervals": 1
+    },
+    {
+      "p": 1,
+      "B": 2,
+      "n": 3,
+      "count": 13,
+      "maxstates": 8,
+      "maxintervals": 1
+    },
+    {
+      "p": 1,
+      "B": 3,
+      "n": 1,
+      "count": 7,
+      "maxstates": 4,
+      "maxintervals": 1
+    },
+    {
+      "p": 1,
+      "B": 3,
+      "n": 2,
+      "count": 15,
+      "maxstates": 7,
+      "maxintervals": 1
+    },
+    {
+      "p": 1,
+      "B": 3,
+      "n": 3,
+      "count": 23,
+      "maxstates": 11,
+      "maxintervals": 1
+    },
+    {
+      "p": 1,
+      "B": 4,
+      "n": 1,
+      "count": 9,
+      "maxstates": 4,
+      "maxintervals": 1
+    },
+    {
+      "p": 1,
+      "B": 4,
+      "n": 2,
+      "count": 25,
+      "maxstates": 9,
+      "maxintervals": 1
+    },
+    {
+      "p": 1,
+      "B": 4,
+      "n": 3,
+      "count": 41,
+      "maxstates": 13,
+      "maxintervals": 1
+    },
+    {
+      "p": 1,
+      "B": 5,
+      "n": 1,
+      "count": 11,
+      "maxstates": 4,
+      "maxintervals": 1
+    },
+    {
+      "p": 1,
+      "B": 5,
+      "n": 2,
+      "count": 39,
+      "maxstates": 9,
+      "maxintervals": 1
+    },
+    {
+      "p": 1,
+      "B": 5,
+      "n": 3,
+      "count": 71,
+      "maxstates": 13,
+      "maxintervals": 1
+    },
+    {
+      "p": 2,
+      "B": 2,
+      "n": 1,
+      "count": 7,
+      "maxstates": 2,
+      "maxintervals": 1
+    },
+    {
+      "p": 2,
+      "B": 2,
+      "n": 2,
+      "count": 13,
+      "maxstates": 6,
+      "maxintervals": 1
+    },
+    {
+      "p": 2,
+      "B": 2,
+      "n": 3,
+      "count": 19,
+      "maxstates": 6,
+      "maxintervals": 1
+    },
+    {
+      "p": 2,
+      "B": 3,
+      "n": 1,
+      "count": 11,
+      "maxstates": 4,
+      "maxintervals": 1
+    },
+    {
+      "p": 2,
+      "B": 3,
+      "n": 2,
+      "count": 23,
+      "maxstates": 8,
+      "maxintervals": 1
+    },
+    {
+      "p": 2,
+      "B": 3,
+      "n": 3,
+      "count": 35,
+      "maxstates": 10,
+      "maxintervals": 1
+    },
+    {
+      "p": 2,
+      "B": 4,
+      "n": 1,
+      "count": 15,
+      "maxstates": 5,
+      "maxintervals": 1
+    },
+    {
+      "p": 2,
+      "B": 4,
+      "n": 2,
+      "count": 39,
+      "maxstates": 9,
+      "maxintervals": 1
+    },
+    {
+      "p": 2,
+      "B": 4,
+      "n": 3,
+      "count": 63,
+      "maxstates": 12,
+      "maxintervals": 1
+    },
+    {
+      "p": 2,
+      "B": 5,
+      "n": 1,
+      "count": 19,
+      "maxstates": 5,
+      "maxintervals": 1
+    },
+    {
+      "p": 2,
+      "B": 5,
+      "n": 2,
+      "count": 67,
+      "maxstates": 11,
+      "maxintervals": 1
+    },
+    {
+      "p": 2,
+      "B": 5,
+      "n": 3,
+      "count": 115,
+      "maxstates": 15,
+      "maxintervals": 1
+    },
+    {
+      "p": 2,
+      "B": 6,
+      "n": 1,
+      "count": 23,
+      "maxstates": 5,
+      "maxintervals": 1
+    },
+    {
+      "p": 2,
+      "B": 6,
+      "n": 2,
+      "count": 111,
+      "maxstates": 13,
+      "maxintervals": 1
+    },
+    {
+      "p": 2,
+      "B": 6,
+      "n": 3,
+      "count": 207,
+      "maxstates": 19,
+      "maxintervals": 1
+    },
+    {
+      "p": 3,
+      "B": 3,
+      "n": 1,
+      "count": 15,
+      "maxstates": 2,
+      "maxintervals": 1
+    },
+    {
+      "p": 3,
+      "B": 3,
+      "n": 2,
+      "count": 29,
+      "maxstates": 6,
+      "maxintervals": 1
+    },
+    {
+      "p": 3,
+      "B": 3,
+      "n": 3,
+      "count": 43,
+      "maxstates": 8,
+      "maxintervals": 1
+    },
+    {
+      "p": 3,
+      "B": 4,
+      "n": 1,
+      "count": 23,
+      "maxstates": 4,
+      "maxintervals": 1
+    },
+    {
+      "p": 3,
+      "B": 4,
+      "n": 2,
+      "count": 51,
+      "maxstates": 8,
+      "maxintervals": 1
+    },
+    {
+      "p": 3,
+      "B": 4,
+      "n": 3,
+      "count": 79,
+      "maxstates": 12,
+      "maxintervals": 1
+    },
+    {
+      "p": 3,
+      "B": 5,
+      "n": 1,
+      "count": 31,
+      "maxstates": 5,
+      "maxintervals": 1
+    },
+    {
+      "p": 3,
+      "B": 5,
+      "n": 2,
+      "count": 87,
+      "maxstates": 11,
+      "maxintervals": 1
+    },
+    {
+      "p": 3,
+      "B": 5,
+      "n": 3,
+      "count": 143,
+      "maxstates": 13,
+      "maxintervals": 1
+    },
+    {
+      "p": 3,
+      "B": 6,
+      "n": 1,
+      "count": 39,
+      "maxstates": 6,
+      "maxintervals": 1
+    },
+    {
+      "p": 3,
+      "B": 6,
+      "n": 2,
+      "count": 151,
+      "maxstates": 12,
+      "maxintervals": 1
+    },
+    {
+      "p": 3,
+      "B": 6,
+      "n": 3,
+      "count": 263,
+      "maxstates": 15,
+      "maxintervals": 1
+    },
+    {
+      "p": 3,
+      "B": 7,
+      "n": 1,
+      "count": 47,
+      "maxstates": 6,
+      "maxintervals": 1
+    },
+    {
+      "p": 3,
+      "B": 7,
+      "n": 2,
+      "count": 271,
+      "maxstates": 14,
+      "maxintervals": 1
+    },
+    {
+      "p": 3,
+      "B": 7,
+      "n": 3,
+      "count": 495,
+      "maxstates": 19,
+      "maxintervals": 1
+    },
+    {
+      "p": 4,
+      "B": 4,
+      "n": 1,
+      "count": 31,
+      "maxstates": 2,
+      "maxintervals": 1
+    },
+    {
+      "p": 4,
+      "B": 4,
+      "n": 2,
+      "count": 61,
+      "maxstates": 6,
+      "maxintervals": 1
+    },
+    {
+      "p": 4,
+      "B": 4,
+      "n": 3,
+      "count": 91,
+      "maxstates": 8,
+      "maxintervals": 1
+    },
+    {
+      "p": 4,
+      "B": 5,
+      "n": 1,
+      "count": 47,
+      "maxstates": 4,
+      "maxintervals": 1
+    },
+    {
+      "p": 4,
+      "B": 5,
+      "n": 2,
+      "count": 107,
+      "maxstates": 8,
+      "maxintervals": 1
+    },
+    {
+      "p": 4,
+      "B": 5,
+      "n": 3,
+      "count": 167,
+      "maxstates": 12,
+      "maxintervals": 1
+    },
+    {
+      "p": 4,
+      "B": 6,
+      "n": 1,
+      "count": 63,
+      "maxstates": 5,
+      "maxintervals": 1
+    },
+    {
+      "p": 4,
+      "B": 6,
+      "n": 2,
+      "count": 183,
+      "maxstates": 11,
+      "maxintervals": 1
+    },
+    {
+      "p": 4,
+      "B": 6,
+      "n": 3,
+      "count": 303,
+      "maxstates": 17,
+      "maxintervals": 1
+    },
+    {
+      "p": 4,
+      "B": 7,
+      "n": 1,
+      "count": 79,
+      "maxstates": 6,
+      "maxintervals": 1
+    },
+    {
+      "p": 4,
+      "B": 7,
+      "n": 2,
+      "count": 319,
+      "maxstates": 14,
+      "maxintervals": 1
+    },
+    {
+      "p": 4,
+      "B": 7,
+      "n": 3,
+      "count": 559,
+      "maxstates": 18,
+      "maxintervals": 1
+    },
+    {
+      "p": 4,
+      "B": 8,
+      "n": 1,
+      "count": 95,
+      "maxstates": 7,
+      "maxintervals": 1
+    },
+    {
+      "p": 4,
+      "B": 8,
+      "n": 2,
+      "count": 575,
+      "maxstates": 15,
+      "maxintervals": 1
+    },
+    {
+      "p": 4,
+      "B": 8,
+      "n": 3,
+      "count": 1055,
+      "maxstates": 20,
+      "maxintervals": 1
+    }
+  ],
+  "BF16": [
+    {
+      "n": 1,
+      "cardinality": "65279",
+      "bits": 16,
+      "maxstates": 11,
+      "maxintervals": 1,
+      "seconds": 0.0023462772369384766
+    },
+    {
+      "n": 2,
+      "cardinality": "1991054079",
+      "bits": 31,
+      "maxstates": 49,
+      "maxintervals": 1,
+      "seconds": 0.010033130645751953
+    },
+    {
+      "n": 3,
+      "cardinality": "37698007274239",
+      "bits": 46,
+      "maxstates": 96,
+      "maxintervals": 1,
+      "seconds": 0.024877071380615234
+    },
+    {
+      "n": 4,
+      "cardinality": "496515485393031935",
+      "bits": 59,
+      "maxstates": 159,
+      "maxintervals": 1,
+      "seconds": 0.0924830436706543
+    },
+    {
+      "n": 5,
+      "cardinality": "4831525947874739557119",
+      "bits": 73,
+      "maxstates": 232,
+      "maxintervals": 1,
+      "seconds": 0.06641173362731934
+    },
+    {
+      "n": 6,
+      "cardinality": "36010931639538166548206335",
+      "bits": 85,
+      "maxstates": 308,
+      "maxintervals": 1,
+      "seconds": 0.10094547271728516
+    },
+    {
+      "n": 7,
+      "cardinality": "210340621796137964418616333055",
+      "bits": 98,
+      "maxstates": 392,
+      "maxintervals": 1,
+      "seconds": 0.13298630714416504
+    },
+    {
+      "n": 8,
+      "cardinality": "977120475109707676735346213982975",
+      "bits": 110,
+      "maxstates": 505,
+      "maxintervals": 1,
+      "seconds": 0.17716240882873535
+    },
+    {
+      "n": 9,
+      "cardinality": "3643207565970133682813381463265055487",
+      "bits": 122,
+      "maxstates": 624,
+      "maxintervals": 1,
+      "seconds": 0.273956298828125
+    },
+    {
+      "n": 10,
+      "cardinality": "10957199520660882834376142140955258327807",
+      "bits": 134,
+      "maxstates": 746,
+      "maxintervals": 1,
+      "seconds": 0.27994847297668457
+    },
+    {
+      "n": 11,
+      "cardinality": "26626003687538777163510559874951890607608575",
+      "bits": 145,
+      "maxstates": 874,
+      "maxintervals": 1,
+      "seconds": 0.4205207824707031
+    },
+    {
+      "n": 12,
+      "cardinality": "52208655867620555664506504505318600759162770175",
+      "bits": 156,
+      "maxstates": 1010,
+      "maxintervals": 1,
+      "seconds": 0.47229838371276855
+    },
+    {
+      "n": 13,
+      "cardinality": "82272630539537229055468643030584346045458507174655",
+      "bits": 166,
+      "maxstates": 1153,
+      "maxintervals": 1,
+      "seconds": 0.5334436893463135
+    },
+    {
+      "n": 14,
+      "cardinality": "103488762354946286926577246629998185355643025005810431",
+      "bits": 177,
+      "maxstates": 1300,
+      "maxintervals": 1,
+      "seconds": 0.5937478542327881
+    },
+    {
+      "n": 15,
+      "cardinality": "102903032136207943469061375501177073440508713285786604287",
+      "bits": 187,
+      "maxstates": 1451,
+      "maxintervals": 1,
+      "seconds": 0.7197303771972656
+    },
+    {
+      "n": 16,
+      "cardinality": "79836339400350442570370747392586509158514932583052533371647",
+      "bits": 196,
+      "maxstates": 1627,
+      "maxintervals": 1,
+      "seconds": 0.8514416217803955
+    },
+    {
+      "n": 17,
+      "cardinality": "47519649937618211042601374735391855438057382463142428136510207",
+      "bits": 205,
+      "maxstates": 1824,
+      "maxintervals": 1,
+      "seconds": 1.0298218727111816
+    },
+    {
+      "n": 18,
+      "cardinality": "21235871377390369573100488884193008145156197383311635254040924927",
+      "bits": 214,
+      "maxstates": 2024,
+      "maxintervals": 1,
+      "seconds": 1.105093240737915
+    },
+    {
+      "n": 19,
+      "cardinality": "6932002839792779565075958648485401262924038704102999432457469891327",
+      "bits": 223,
+      "maxstates": 2230,
+      "maxintervals": 1,
+      "seconds": 1.313690185546875
+    },
+    {
+      "n": 20,
+      "cardinality": "1595921504126359580450015436825055034775570407663221142728376214426367",
+      "bits": 230,
+      "maxstates": 2444,
+      "maxintervals": 1,
+      "seconds": 1.46321439743042
+    },
+    {
+      "n": 21,
+      "cardinality": "247714649392963551829341274875248724772339083078288689567768224065721087",
+      "bits": 238,
+      "maxstates": 2666,
+      "maxintervals": 1,
+      "seconds": 1.531132459640503
+    },
+    {
+      "n": 22,
+      "cardinality": "24448923144796193473861819339175673375982238359515462232407666625671926527",
+      "bits": 244,
+      "maxstates": 2898,
+      "maxintervals": 1,
+      "seconds": 1.6711091995239258
+    },
+    {
+      "n": 23,
+      "cardinality": "1421161353589283818611987563920769054320713974017333765176008007766244659967",
+      "bits": 250,
+      "maxstates": 3140,
+      "maxintervals": 1,
+      "seconds": 1.8585641384124756
+    },
+    {
+      "n": 24,
+      "cardinality": "44020207604340688299146937763261961267986340596834538281541203835861251461887",
+      "bits": 255,
+      "maxstates": 3392,
+      "maxintervals": 1,
+      "seconds": 2.0310661792755127
+    },
+    {
+      "n": 25,
+      "cardinality": "642056074268291236432599761738910734221338479135805140859448898479549308015359",
+      "bits": 259,
+      "maxstates": 3653,
+      "maxintervals": 1,
+      "seconds": 2.1519172191619873
+    },
+    {
+      "n": 26,
+      "cardinality": "3935595317524149204257524581888975673133577118420081470503142955336631349220095",
+      "bits": 262,
+      "maxstates": 3920,
+      "maxintervals": 1,
+      "seconds": 2.682755708694458
+    },
+    {
+      "n": 27,
+      "cardinality": "10639203751703409984009829410136218574384655760794810250990446930153790334374655",
+      "bits": 263,
+      "maxstates": 4193,
+      "maxintervals": 1,
+      "seconds": 2.7751550674438477
+    },
+    {
+      "n": 28,
+      "cardinality": "18014842880769093736647967005050324882654189033833473289191191008037736658834175",
+      "bits": 264,
+      "maxstates": 4472,
+      "maxintervals": 1,
+      "seconds": 2.9809181690216064
+    },
+    {
+      "n": 29,
+      "cardinality": "25396588562800174741444354791508757176197164365164224563381306578341881670079231",
+      "bits": 264,
+      "maxstates": 4749,
+      "maxintervals": 1,
+      "seconds": 3.3931667804718018
+    },
+    {
+      "n": 30,
+      "cardinality": "32778334251679082199697005085812611301843125887598810520896727558846343684625151",
+      "bits": 265,
+      "maxstates": 5018,
+      "maxintervals": 1,
+      "seconds": 3.589616060256958
+    },
+    {
+      "n": 31,
+      "cardinality": "40160079940557989657949655380116465427489087410033396478412148539350805699171071",
+      "bits": 265,
+      "maxstates": 5279,
+      "maxintervals": 1,
+      "seconds": 3.770244598388672
+    },
+    {
+      "n": 32,
+      "cardinality": "47541825629436897116202305674420319553135048932467982435927569519855267713716991",
+      "bits": 265,
+      "maxstates": 5530,
+      "maxintervals": 1,
+      "seconds": 3.931548833847046
+    },
+    {
+      "n": 40,
+      "cardinality": "106595791140468156782223508028851152558302741111944670096050937363890963830084351",
+      "bits": 266,
+      "maxstates": 7298,
+      "maxintervals": 1,
+      "seconds": 6.2201621532440186
+    },
+    {
+      "n": 48,
+      "cardinality": "165649756651499416448244710383281985563470433291421357756174305207926659946451711",
+      "bits": 267,
+      "maxstates": 9458,
+      "maxintervals": 1,
+      "seconds": 9.534409046173096
+    },
+    {
+      "n": 56,
+      "cardinality": "224703722162530676114265912737712818568638125470898045416297673051962356062819071",
+      "bits": 267,
+      "maxstates": 11626,
+      "maxintervals": 1,
+      "seconds": 12.734934091567993
+    },
+    {
+      "n": 65,
+      "cardinality": "291139433362440843238539765386447505699451779172809319033936461876502514193732351",
+      "bits": 268,
+      "maxstates": 13869,
+      "maxintervals": 1,
+      "seconds": 16.691038131713867
+    }
+  ],
+  "stability": {
+    "n_ge": 32,
+    "M_integer": "3690872844439453729126325147151927062822980761217292978757710490252231007272960",
+    "one_fringe_holes": "94337018207344070773941251871651506233767859892719384102282950928143758375876225",
+    "slope": "7381745688878907458252650294303854125645961522434585957515420980504462014545920",
+    "intercept": "-188674036414688141547882503743303012467535719785438768204565901856287516751752449",
+    "certified_by": [
+      32,
+      65
+    ]
+  }
+}

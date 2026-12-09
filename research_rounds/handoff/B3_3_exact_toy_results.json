@@ -1,0 +1,88 @@
+{
+  "1": {
+    "histories": 9,
+    "classes": 9,
+    "distinct_keys_histories": 9,
+    "distinct_keys_classes": 9,
+    "max_class": 1
+  },
+  "2": {
+    "histories": 45,
+    "classes": 42,
+    "distinct_keys_histories": 27,
+    "distinct_keys_classes": 27,
+    "max_class": 2
+  },
+  "3": {
+    "histories": 165,
+    "classes": 95,
+    "distinct_keys_histories": 27,
+    "distinct_keys_classes": 27,
+    "max_class": 7
+  },
+  "horizon_witnesses": {
+    "2": {
+      "history_a": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        258,
+        264
+      ],
+      "history_b": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        260,
+        264
+      ],
+      "suffix": [
+        256,
+        256
+      ],
+      "outputs": [
+        256,
+        258
+      ],
+      "units": "1/256"
+    },
+    "3": {
+      "history_a": [
+        256,
+        256,
+        256,
+        256,
+        262,
+        264,
+        264,
+        264
+      ],
+      "history_b": [
+        256,
+        256,
+        256,
+        256,
+        264,
+        264,
+        264,
+        264
+      ],
+      "suffix": [
+        256,
+        256,
+        258
+      ],
+      "outputs": [
+        258,
+        260
+      ],
+      "units": "1/256"
+    }
+  }
+}

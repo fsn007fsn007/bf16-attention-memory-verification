@@ -1,0 +1,25 @@
+name: research-rounds
+on: [push, workflow_dispatch]
+jobs:
+  independent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: independent audits
+        working-directory: research_rounds/independent
+        run: |
+          set -e
+          for f in *.py; do echo "== $f"; python -W ignore $f | tail -3; done
+      - name: round 4 verifiers
+        working-directory: research_rounds/handoff
+        run: |
+          set -e
+          for f in B3_3_round4_verify.py B3_3_round4_simplex_verify.py B3_3_round4_joint_order.py B3_3_round3_verify.py B3_3_round2_checks.py; do echo "== $f"; python -W ignore $f | tail -3; done
+      - name: sumset certificate
+        working-directory: research_rounds/handoff
+        run: python -W ignore B3_3_sumset_stability_check.py --recompute --cross-check | tail -5

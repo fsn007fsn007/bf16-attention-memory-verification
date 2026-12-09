@@ -1,0 +1,88 @@
+{
+  "230": [
+    {
+      "T": 131072,
+      "log2_lower_numeric": "511248541.1615695176098665054019878265485",
+      "bits": 511248542,
+      "percent": 95.22746168076992
+    },
+    {
+      "T": 524288,
+      "log2_lower_numeric": "2043945617.123525704300961474845544809223",
+      "bits": 2043945618,
+      "percent": 95.17863476648927
+    },
+    {
+      "T": 1048576,
+      "log2_lower_numeric": "4086842668.572799817303384074329996722037",
+      "bits": 4086842669,
+      "percent": 95.15422091353685
+    }
+  ],
+  "233": [
+    {
+      "T": 131072,
+      "log2_lower_numeric": "511559759.029702936423165465981393556236",
+      "bits": 511559760,
+      "percent": 95.28543055057526
+    },
+    {
+      "T": 524288,
+      "log2_lower_numeric": "2045190488.596059379554157317163167727973",
+      "bits": 2045190489,
+      "percent": 95.23660358972847
+    },
+    {
+      "T": 1048576,
+      "log2_lower_numeric": "4089332411.517867167809775758965242559538",
+      "bits": 4089332412,
+      "percent": 95.21218976005912
+    }
+  ],
+  "shell_233_check": {
+    "level_count": 29824,
+    "potential_range_actual": 2916513025,
+    "min_adjacent_gap": 64
+  },
+  "order_code": {
+    "n": 100,
+    "coordinates": 128,
+    "triples": 161700,
+    "coverage_hist": [
+      0,
+      0,
+      27,
+      161673
+    ],
+    "bad": 0,
+    "seed": 20261209
+  },
+  "order_bits": [
+    {
+      "T": 131072,
+      "groups": 1310,
+      "address_bits": 11,
+      "worst_automorphism_exp": 97,
+      "bits": 560373,
+      "bits_per_token": 4.27530014961226
+    },
+    {
+      "T": 524288,
+      "groups": 5242,
+      "address_bits": 13,
+      "worst_automorphism_exp": 97,
+      "bits": 2242345,
+      "bits_per_token": 4.276931943562494
+    },
+    {
+      "T": 1048576,
+      "groups": 10485,
+      "address_bits": 14,
+      "worst_automorphism_exp": 97,
+      "bits": 4485116,
+      "bits_per_token": 4.277339892050052
+    }
+  ],
+  "order_fp32_smoke": "200 triples x 3 isolated leaves, both numerator conventions",
+  "subset_count": "all subset sizes 1..128, sequential normalized-weight sums unique after BF16"
+}
