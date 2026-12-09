@@ -23,9 +23,9 @@ At the end it asserts the headline count of 4,268,932,080 bits.
 | Cor 3.4 (R1 optimum 4,273,986,870) and interval ceilings | `B3_3_V0.1.1_verify.py`, `verify_v014.py` |
 | Thm 4.1 mirror suffix, Thm 4.5 collision | `verify_v014.py`, `research_rounds/handoff/B3_3_round2_checks.py` |
 | Prop 4.7 sumsets | `research_rounds/handoff/B3_3_sumset_stability_check.py --recompute --cross-check` |
-| Thm 5.5 address-payload | `B3_3_V0.1.2_verify.py` |
-| Thms 5.6–5.8 sparse and adaptive | `research_rounds/handoff/B3_3_round4_*`, `research_rounds/handoff_round5/*`, `research_rounds/independent/my_simplex.py`, `my_rand.py`, `my_r5.py` |
-| Thms 5.9–5.11 local exposure and mixed supports | `research_rounds/m128/*`, `research_rounds/independent/my_m128.py` |
+| Thm 5.2 address-payload | `B3_3_V0.1.2_verify.py` |
+| Thms 5.3–5.5 sparse and adaptive | `research_rounds/handoff/B3_3_round4_*`, `research_rounds/handoff_round5/*`, `research_rounds/independent/my_simplex.py`, `my_rand.py`, `my_r5.py` |
+| Thms 5.6–5.8 local exposure and mixed supports | `research_rounds/m128/*`, `research_rounds/independent/my_m128.py` |
 | Def 6.1 and Thms 6.2, 6.4 (FP32) | `REFERENCE_R3.py`, `verify_v013.py`, `research_rounds/handoff/B3_3_round3_verify.py` |
 | Prop 6.5 order | `research_rounds/handoff_round6/*`, `research_rounds/handoff_round7/order_cert.py`, `independent_checks.py` |
 | Thms 7.1–7.2 and Prop 7.3 (cube) | `research_rounds/handoff_round6/*`, `research_rounds/handoff_round7/cube_cert.py`, `research_rounds/independent/my_r67.py` |
@@ -34,7 +34,7 @@ At the end it asserts the headline count of 4,268,932,080 bits.
 Run these from this folder:
 ```
 python B3_3_V0.1.1_verify.py   # R1 optimum and earlier code bounds (interval ceilings)
-python B3_3_V0.1.2_verify.py   # Theorem 5.5 (address-payload) scalars and interval ceilings
+python B3_3_V0.1.2_verify.py   # Theorem 5.2 (address-payload) scalars and interval ceilings
 python verify_v013.py          # value barrier, scaled remark, R3-ref cross-binade checks (39 checks)
 python verify_v014.py          # V0.1.4 audit: 47 checks; writes TEST_RESULTS.json, NUMERICAL_CERTIFICATES.json
 python REFERENCE_R3.py         # FP32 overflow/underflow demo of the reference implementation
