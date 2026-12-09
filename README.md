@@ -1,15 +1,36 @@
-# Reproducibility package: B3.3 V0.1.4
+# Reproducibility package for preprint v0.1.9
 
-This package accompanies "Exact Memory Complexity of BF16 Softmax Attention: Rounding-Threshold Observability and Finite-Horizon Lower Bounds" (preprint v0.1.4).
+This package accompanies "Exact Memory Complexity of BF16 Softmax Attention: Rounding-Threshold Observability and Finite-Horizon Lower Bounds" (Fahad Alasmari, preprint v0.1.9, December 2026).
 
-It runs on a CPU only. It needs no GPU, no network and no model downloads.
+It runs on a CPU only. It needs no GPU, no network and no model downloads. It was tested with Python 3.12 (see `requirements.txt`) and needs `g++` only for `research_rounds/handoff_round7/cube_cert.py`.
 
-## Setup
+## One command
 ```
 python -m pip install -r requirements.txt
+sha256sum -c SHA256SUMS.txt     # manifest of every file
+python run_all.py               # every verifier; exit code 0 = all PASS (add --quick to skip the long sumset rerun)
 ```
+`run_all.py` labels each script with the kind of check it performs:
+- **CERT**: a rigorous certificate, using exact integer or rational arithmetic, or directed intervals.
+- **EXH**: an exhaustive enumeration.
+- **RAND**: a randomized regression test, which is supporting evidence only.
 
-## Run
+At the end it asserts the headline count of 4,268,932,080 bits.
+
+## Where each result is checked
+| Paper result | Script(s) |
+|---|---|
+| Cor 3.4 (R1 optimum 4,273,986,870) and interval ceilings | `B3_3_V0.1.1_verify.py`, `verify_v014.py` |
+| Thm 4.1 mirror suffix, Thm 4.5 collision | `verify_v014.py`, `research_rounds/handoff/B3_3_round2_checks.py` |
+| Prop 4.7 sumsets | `research_rounds/handoff/B3_3_sumset_stability_check.py --recompute --cross-check` |
+| Thm 5.5 address-payload | `B3_3_V0.1.2_verify.py` |
+| Thms 5.6–5.8 sparse and adaptive | `research_rounds/handoff/B3_3_round4_*`, `research_rounds/handoff_round5/*`, `research_rounds/independent/my_simplex.py`, `my_rand.py`, `my_r5.py` |
+| Thms 5.9–5.11 local exposure and mixed supports | `research_rounds/m128/*`, `research_rounds/independent/my_m128.py` |
+| Def 6.1 and Thms 6.2, 6.4 (FP32) | `REFERENCE_R3.py`, `verify_v013.py`, `research_rounds/handoff/B3_3_round3_verify.py` |
+| Prop 6.5 order | `research_rounds/handoff_round6/*`, `research_rounds/handoff_round7/order_cert.py`, `independent_checks.py` |
+| Thms 7.1–7.2 and Prop 7.3 (cube) | `research_rounds/handoff_round6/*`, `research_rounds/handoff_round7/cube_cert.py`, `research_rounds/independent/my_r67.py` |
+
+## Individual scripts (top level)
 Run these from this folder:
 ```
 python B3_3_V0.1.1_verify.py   # R1 optimum and earlier code bounds (interval ceilings)
