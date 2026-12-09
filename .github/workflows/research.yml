@@ -28,3 +28,14 @@ jobs:
         run: |
           set -e
           for f in B3_3_round5_verify.py B3_3_round5_refined_verify.py B3_3_round5_randomized.py; do echo "== $f"; python -W ignore $f | tail -3; done
+      - name: round 6 verifiers
+        working-directory: research_rounds/handoff_round6
+        run: |
+          set -e
+          for f in B3_3_round6_verify.py B3_3_round6_cube_certificate.py B3_3_round6_joint_verify.py; do echo "== $f"; python -W ignore $f | tail -3; done
+      - name: round 7 verifiers (cube_cert needs g++)
+        working-directory: research_rounds/handoff_round7
+        run: |
+          set -e
+          g++ --version | head -1
+          for f in cube_cert.py order_cert.py independent_checks.py; do echo "== $f"; python -W ignore $f | tail -3; done

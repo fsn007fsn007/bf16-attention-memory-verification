@@ -37,3 +37,16 @@ Results of the audit run (9 Dec 2026): all 23 scripts exit with code 0, includin
 - `independent/my_r5.py`: an independent recount that reproduces every certified number:
   - the refined family: 18,679,755 ordered triples, 352 cold-alphabet sizes, 4,268,271,607 bits;
   - the conservative family: 4,268,246,974 bits, randomized 4,221,726,421 bits, 860 feasible sums, 960 feasible magnitudes.
+
+## Rounds 6 and 7 (cube collision distances, order witnesses)
+
+- `handoff_round6/`, `handoff_round7/`: the Round 6 and Round 7 packages. CI reruns all six verifiers; `cube_cert.py` compiles `cube_grid.cpp` and needs `g++`.
+- `independent/my_r67.py`: an independent recount that reproduces:
+  - C2 = 10, 214 and 64,038 at T = 4, 8, 16, by brute-force clique cover;
+  - the essential-face lemma on every array tested;
+  - Bessel sensitivity bounds on random tests;
+  - order bits 1,492,727 / 5,971,216 / 11,943,385;
+  - joint bits 4,014,699,185 (93.4745%);
+  - the midpoint representative 0x2e2c8000 / 0x21c0000b.
+- `independent/my_d34_grid.py`: a non-certified grid check of D3 and D4 that lands inside the certified enclosures.
+- `conditional_r6_r7/`: the R6-C/D/E and R7 session files. **Not used in the paper.** The R6-D figure (4,268,862,786 bits) depends on a local-exposure lemma that has not been proved, and R6-E is a projection. Nothing in this folder runs in CI.

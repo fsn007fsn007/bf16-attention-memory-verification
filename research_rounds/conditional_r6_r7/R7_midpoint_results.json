@@ -1,0 +1,18 @@
+{
+  "alphabet": 65279,
+  "history_rows": 13,
+  "hidden_candidates": 193,
+  "exact_group_identity_comparisons": 37249,
+  "max_binary_search_probes": 8,
+  "axis_count": 129,
+  "cold_count": 62977,
+  "axis_probability": 2.068676710496081e-05,
+  "axis_union_failure_rational_upper": 5.3011498571675015e-06,
+  "interior_mass_rigorous_lower": 0.1370895910513932,
+  "uniform_sample_size": 1000000,
+  "uniform_sample_interior_count": 254472,
+  "uniform_sample_interior_fraction": 0.254472,
+  "fixed_midpoint_ordered_pairs": 512,
+  "fixed_midpoint_pair_probability": 1.201497786859498e-07,
+  "fixed_midpoint_bits_lost_per_paired_row": 11.494331336581729
+}

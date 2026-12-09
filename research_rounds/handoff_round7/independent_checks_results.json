@@ -1,0 +1,9 @@
+{
+  "essential_face_arrays": [
+    6561,
+    65536
+  ],
+  "marker_triples_all_tree_outcomes": 2097152,
+  "selector_triples": 500,
+  "selector_records": 14641
+}

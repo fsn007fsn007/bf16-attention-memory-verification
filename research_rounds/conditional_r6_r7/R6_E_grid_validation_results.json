@@ -1,0 +1,24 @@
+{
+  "status": "exact gridded mass and within-stratum bound; cross probability empirical, not a certificate",
+  "seed": 60210,
+  "samples": 1000000,
+  "tested": 1,
+  "finite": 1,
+  "base_loss": 4.886706603046053,
+  "base_sample_f": 0.04884,
+  "rows": [
+    {
+      "loss": 4.8024852160556915,
+      "h": 4,
+      "S": 83456,
+      "L": 4,
+      "f": 0.005747599757520988,
+      "nn": 5692,
+      "p43": 8.824864795642917e-07,
+      "ah": 0.02676753772169027,
+      "w3": 1,
+      "wh": 1,
+      "a": 0.6372705114871092
+    }
+  ]
+}

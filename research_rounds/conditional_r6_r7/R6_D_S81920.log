@@ -1,0 +1,2 @@
+EXACT MASS 67963 0.04975147435167825 seconds 4.928890358999979
+{'F_lower': '497514743/10000000000', 'a_upper': '3089774919/5000000000', 'F_approx': 0.0497514743, 'a_approx': 0.6179549838, 'cross_approx': 0.3047294636989038, 'bits': {'131072': 534066641, '524288': 2135116829, '1048576': 4268834608}, 'threshold': 81920, 'margin': 256, 'warm': 4, 'score_step': 64, 'tight_target': True, 'adaptive': True, 'trim': 0, 'groups': 67963, 'conflict_scale': 16777216, 'seconds': 21.18}
