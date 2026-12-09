@@ -1,6 +1,6 @@
-# Reproducibility package for preprint v0.1.9
+# Reproducibility package for preprint V0.2.0
 
-This package accompanies "Exact Memory Complexity of BF16 Softmax Attention: Rounding-Threshold Observability and Finite-Horizon Lower Bounds" (Fahad Alasmari, preprint v0.1.9, December 2026).
+This package accompanies "Exact and Near-Exact Memory Bounds for BF16 Softmax Attention under Rounded Observation" (Fahad Alasmari, preprint V0.2.0, December 2026).
 
 It runs on a CPU only. It needs no GPU, no network and no model downloads. It was tested with Python 3.12 (see `requirements.txt`) and needs `g++` only for `research_rounds/handoff_round7/cube_cert.py`.
 
@@ -48,3 +48,15 @@ Each script exits with code 0 only if every check passes. The expected console o
 - **NUMERICAL_CERTIFICATES.json:** a directed-interval enclosure for log2 of each bound, the certified integer ceiling, and the percentage of raw storage.
 
 Finite tests support the proofs in the paper. They do not replace them.
+
+## License
+
+The code in this repository is released under the MIT License (see `LICENSE`). The paper, when included in this repository, is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+## Citation
+
+If you use this code, please cite the paper and this repository:
+
+> Fahad Alasmari. "Exact and Near-Exact Memory Bounds for BF16 Softmax Attention under Rounded Observation." Preprint V0.2.0, December 2026. Code: https://github.com/fsn007fsn007/bf16-attention-memory-verification
+
+A Zenodo DOI will be added on release. Machine-readable metadata is in `CITATION.cff`.

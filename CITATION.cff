@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Verification code for: Exact and Near-Exact Memory Bounds for BF16 Softmax Attention under Rounded Observation"
+authors:
+  - family-names: Alasmari
+    given-names: Fahad
+version: 0.2.0
+date-released: 2026-12-10
+license: MIT
+repository-code: "https://github.com/fsn007fsn007/bf16-attention-memory-verification"
+type: software

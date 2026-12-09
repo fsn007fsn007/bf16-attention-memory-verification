@@ -15,5 +15,5 @@ int main(){vector<int>P;for(int p=119;p<=127;p++)for(int f=0;f<128;f++)P.push_ba
  if(rate>best){best=rate;best3=S3;best4=S4;bestN3=N3;bestH3=H3;bestH4=H4;cout<<"best "<<S3<<" "<<S4<<" n3 "<<N3<<" rate "<<setprecision(15)<<rate<<endl;}};
  for(int S3=55000;S3<=110000;S3+=5000)for(int S4=S3+4000;S4<=S3*4/3;S4+=3000)run(S3,S4);
  int s3=best3,s4=best4;for(int S3=s3-4000;S3<=s3+4000;S3+=1000)for(int S4=s4-4000;S4<=s4+4000;S4+=1000)if(S4>S3&&S4<=S3*4/3)run(S3,S4);
- cout<<"FINAL "<<best3<<" "<<best4<<" "<<bestN3<<" "<<setprecision(17)<<best<<endl;ofstream f("/mnt/data/B3_3_round5_mix34_hist.txt");f<<best3<<" "<<best4<<" "<<bestN3<<"\n";for(int k=0;k<=n;k++)if(bestH3[k]||bestH4[k])f<<2*(B+k)+1<<" "<<bestH3[k]<<" "<<bestH4[k]<<"\n";
+ cout<<"FINAL "<<best3<<" "<<best4<<" "<<bestN3<<" "<<setprecision(17)<<best<<endl;ofstream f("./B3_3_round5_mix34_hist.txt");f<<best3<<" "<<best4<<" "<<bestN3<<"\n";for(int k=0;k<=n;k++)if(bestH3[k]||bestH4[k])f<<2*(B+k)+1<<" "<<bestH3[k]<<" "<<bestH4[k]<<"\n";
 }

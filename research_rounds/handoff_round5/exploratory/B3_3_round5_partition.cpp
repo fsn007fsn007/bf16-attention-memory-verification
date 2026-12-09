@@ -8,5 +8,5 @@ int main(){vector<int>P;for(int p=119;p<=127;p++)for(int f=0;f<128;f++)P.push_ba
  vector<tuple<int,int,U>> nz;for(int ra=0;ra<=n;ra++)for(int rb=0;rb<=n;rb++)if(H[ra*(n+1)+rb])nz.emplace_back(ra,rb,H[ra*(n+1)+rb]);
  for(int a=1;a<127;a++)if(addr[a]>-1e9){int b=128-a;LD sum=0;for(auto [ra,rb,h]:nz)sum+=h*w[a-1][ra]*w[b-2][rb];if(sum==0)continue;LD rate=log2l(sum)+125*log2l(65279.L)+addr[a];if(rate>best){best=rate;bestS=S;bestA=a;bestH=H;cout<<"best "<<S<<" a "<<a<<" rate "<<setprecision(15)<<rate<<endl;}}};
  for(int S=30000;S<=180000;S+=2000)run(S);int s0=bestS;for(int S=max(1000,s0-2000);S<=s0+2000;S+=64)run(S);
- cout<<"FINAL "<<bestS<<" "<<bestA<<" "<<setprecision(17)<<best<<endl;ofstream f("/mnt/data/B3_3_round5_partition_hist.txt");f<<bestS<<" "<<bestA<<"\n";for(int ra=0;ra<=n;ra++)for(int rb=0;rb<=n;rb++)if(bestH[ra*(n+1)+rb])f<<2*(B+ra)+1<<" "<<2*(B+rb)+1<<" "<<bestH[ra*(n+1)+rb]<<"\n";
+ cout<<"FINAL "<<bestS<<" "<<bestA<<" "<<setprecision(17)<<best<<endl;ofstream f("./B3_3_round5_partition_hist.txt");f<<bestS<<" "<<bestA<<"\n";for(int ra=0;ra<=n;ra++)for(int rb=0;rb<=n;rb++)if(bestH[ra*(n+1)+rb])f<<2*(B+ra)+1<<" "<<2*(B+rb)+1<<" "<<bestH[ra*(n+1)+rb]<<"\n";
 }

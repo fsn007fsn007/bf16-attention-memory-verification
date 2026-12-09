@@ -1,0 +1,8 @@
+{
+  "title": "Verification code for: Exact and Near-Exact Memory Bounds for BF16 Softmax Attention under Rounded Observation",
+  "creators": [{"name": "Alasmari, Fahad"}],
+  "license": "MIT",
+  "upload_type": "software",
+  "version": "0.2.0",
+  "description": "CPU-only reproducibility package for the preprint \"Exact and Near-Exact Memory Bounds for BF16 Softmax Attention under Rounded Observation\" (Fahad Alasmari, preprint V0.2.0, December 2026). It contains exact-arithmetic certificates, exhaustive enumerations and randomized regression tests that check the memory bounds stated in the paper, a single entry point (run_all.py) that runs every verifier, and a SHA-256 manifest of all files."
+}
