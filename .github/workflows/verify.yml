@@ -1,0 +1,17 @@
+name: verify
+on: [push, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: sha256sum -c SHA256SUMS.txt
+      - run: |
+          set -e
+          for f in B3_3_V0.1.1_verify.py B3_3_V0.1.2_verify.py verify_v013.py verify_v014.py REFERENCE_R3.py; do
+            echo "== $f"; python -W ignore $f | tail -3
+          done

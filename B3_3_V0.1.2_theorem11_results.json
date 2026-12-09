@@ -1,0 +1,39 @@
+{
+  "theorem": 11,
+  "contract": "R2 H=1; unscaled and standard exact scaling",
+  "address_shell_upper": 20726081,
+  "address_count_certificate": 54322856,
+  "finite_numeric_values_checked": 65279,
+  "address_values_checked": 1024,
+  "reserved_values": 57599,
+  "distinct_differences_checked": 7450,
+  "exact_scale_and_reserved_endpoint_checks": 22350,
+  "concrete_payload_probes": 32,
+  "adjacent_value_pairs_checked": 65278,
+  "rows": {
+    "131072": {
+      "bits": 527479859,
+      "MiB": "62.88049924373626709",
+      "percent": "98.250780068337917328",
+      "fractional_part": "0.69719156441074302697",
+      "interval_ceiling_verified": true
+    },
+    "524288": {
+      "bits": 2108868139,
+      "MiB": "251.39667260646820068",
+      "percent": "98.201825236901640892",
+      "fractional_part": "0.64492883273482017681",
+      "interval_ceiling_verified": true
+    },
+    "1048576": {
+      "bits": 4216680341,
+      "MiB": "502.66746771335601807",
+      "percent": "98.177239787764847279",
+      "fractional_part": "0.20626137667739749427",
+      "interval_ceiling_verified": true
+    }
+  },
+  "R3_new_claim": false,
+  "novelty_audit": "pending for Theorem 11",
+  "scope": "Exact-dyadic checks and interval ceiling verification; no simulated real-exact softmax or GPU tests."
+}

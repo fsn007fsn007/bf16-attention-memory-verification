@@ -1,0 +1,282 @@
+===== python B3_3_V0.1.1_verify.py  (exit 0)
+guard gaps (Fraction(426496, 1), Fraction(213504, 1))
+{
+  "T": 1048576,
+  "d": 128,
+  "raw_bits": 4294967296,
+  "raw_MiB": 512,
+  "bounds": {
+    "original_euclidean": {
+      "bits": 3310739639,
+      "MiB": 394.6709202528,
+      "percent": 77.084164111875,
+      "gap_to_R1_percentage_points": 22.427347279153764,
+      "log2_code_size": 1128.6502665129638,
+      "ceiling_distance": "0.196252834272930048",
+      "falling_factorial_error_upper_bits": "2.7719738e-328",
+      "interval_ceiling_verified": true
+    },
+    "audited_92_no_tail_conservative": {
+      "bits": 3861633687,
+      "MiB": 460.342608332634,
+      "percent": 89.91066568996757,
+      "gap_to_R1_percentage_points": 9.60084570106119,
+      "log2_code_size": 1654.0237709427645,
+      "ceiling_distance": "0.415270041730740447",
+      "falling_factorial_error_upper_bits": "1.9480736e-486",
+      "interval_ceiling_verified": true
+    },
+    "audited_92_no_tail_sharper": {
+      "bits": 3861645529,
+      "MiB": 460.34402000904083,
+      "percent": 89.91094140801579,
+      "gap_to_R1_percentage_points": 9.600569983012974,
+      "log2_code_size": 1654.0350640690467,
+      "ceiling_distance": "0.285914530627751714",
+      "falling_factorial_error_upper_bits": "1.932884e-486",
+      "interval_ceiling_verified": true
+    },
+    "sphere_92_tail": {
+      "bits": 3863722548,
+      "MiB": 460.5916199684143,
+      "percent": 89.95930077508092,
+      "gap_to_R1_percentage_points": 9.552210615947843,
+      "log2_code_size": 1656.0158643602595,
+      "ceiling_distance": "0.0679268680221216551",
+      "falling_factorial_error_upper_bits": "4.8969479e-487",
+      "interval_ceiling_verified": true
+    },
+    "sphere_91_optimal": {
+      "bits": 3863726238,
+      "MiB": 460.59205985069275,
+      "percent": 89.95938668958843,
+      "gap_to_R1_percentage_points": 9.552124701440334,
+      "log2_code_size": 1656.0193826012016,
+      "ceiling_distance": "0.0750873104506430939",
+      "falling_factorial_error_upper_bits": "4.8850205e-487",
+      "interval_ceiling_verified": true
+    },
+    "sphere_117_tail": {
+      "bits": 3857397146,
+      "MiB": 459.8375732898712,
+      "percent": 89.81202603317797,
+      "gap_to_R1_percentage_points": 9.69948535785079,
+      "log2_code_size": 1649.983490228832,
+      "ceiling_distance": "0.194837531522673841",
+      "falling_factorial_error_upper_bits": "3.2051698e-485",
+      "interval_ceiling_verified": true
+    },
+    "guarded_R3": {
+      "bits": 3889078066,
+      "MiB": 463.61423325538635,
+      "percent": 90.54965493269265,
+      "gap_to_R1_percentage_points": 8.961856458336115,
+      "log2_code_size": 1680.196770604557,
+      "ceiling_distance": "0.121906196417897713",
+      "falling_factorial_error_upper_bits": "2.574823e-494",
+      "interval_ceiling_verified": true
+    },
+    "explicit_lift": {
+      "bits": 4057525505,
+      "MiB": 483.6947327852249,
+      "percent": 94.47162749711424,
+      "gap_to_R1_percentage_points": 5.039883893914521,
+      "log2_code_size": 1840.8407663171026,
+      "ceiling_distance": "0.326371896859885947",
+      "falling_factorial_error_upper_bits": "1.1274208e-542",
+      "interval_ceiling_verified": true
+    },
+    "reciprocal_230": {
+      "bits": 4086842669,
+      "MiB": 487.18961107730865,
+      "percent": 95.15422091353685,
+      "gap_to_R1_percentage_points": 4.357290477491915,
+      "log2_code_size": 1868.7997928887844,
+      "ceiling_distance": "0.427200182696615926",
+      "falling_factorial_error_upper_bits": "4.3209615e-551",
+      "interval_ceiling_verified": true
+    },
+    "reciprocal_231": {
+      "bits": 4087676174,
+      "MiB": 487.2889726161957,
+      "percent": 95.17362746410072,
+      "gap_to_R1_percentage_points": 4.337883926928043,
+      "log2_code_size": 1869.5946846786903,
+      "ceiling_distance": "0.0262921071899113071",
+      "falling_factorial_error_upper_bits": "2.4905435e-551",
+      "interval_ceiling_verified": true
+    },
+    "R1_exact": {
+      "bits": 4273986870,
+      "MiB": 509.49893832206726,
+      "percent": 99.51151139102876,
+      "gap_to_R1_percentage_points": 0.0,
+      "log2_code_size": 2047.2744110824613,
+      "ceiling_distance": "0.180147411915879832",
+      "falling_factorial_error_upper_bits": "8.1164639e-605",
+      "interval_ceiling_verified": true
+    },
+    "R2_mirror_H3T": {
+      "bits": 4273986870,
+      "MiB": 509.49893832206726,
+      "percent": 99.51151139102876,
+      "gap_to_R1_percentage_points": 0.0,
+      "log2_code_size": 2047.2744110824613,
+      "ceiling_distance": "0.180147411915879832",
+      "falling_factorial_error_upper_bits": "8.1164639e-605",
+      "interval_ceiling_verified": true
+    }
+  },
+  "shell_max_legal_E": 117,
+  "shell_optimal_E": 91,
+  "shell_opt_window_example": [
+    37,
+    128
+  ],
+  "finite_BF16_patterns_checked": 65280,
+  "required_gap": "196.1567381991433862359844",
+  "guard_gaps": [
+    426496,
+    213504
+  ],
+  "guard_relative_gap_lower": 140730.82455378477,
+  "guard_adversarial_cases": 1600,
+  "guard_smallest_observed_gap": 640000.0,
+  "scalar_edges_checked": [
+    29439,
+    29567,
+    12031
+  ],
+  "guard_boundary_pairs_checked": 186,
+  "lift_checks": 100,
+  "marker_checks": 8,
+  "exhaustive_marker_patterns": 65280,
+  "mirror_algebra_cases": 10,
+  "baseline_counts": [
+    [
+      1,
+      12,
+      12,
+      12
+    ],
+    [
+      2,
+      78,
+      74,
+      71
+    ],
+    [
+      3,
+      364,
+      316,
+      280
+    ],
+    [
+      4,
+      1365,
+      1059,
+      837
+    ],
+    [
+      5,
+      4368,
+      2984,
+      2068
+    ]
+  ],
+  "R1_L_approx": "4273986869.8198525880841201682891491",
+  "status": "Analytical proof under explicit contracts; CPU checks are not formal or production-kernel verification."
+}
+===== python B3_3_V0.1.2_verify.py  (exit 0)
+{
+  "theorem": 11,
+  "contract": "R2 H=1; unscaled and standard exact scaling",
+  "address_shell_upper": 20726081,
+  "address_count_certificate": 54322856,
+  "finite_numeric_values_checked": 65279,
+  "address_values_checked": 1024,
+  "reserved_values": 57599,
+  "distinct_differences_checked": 7450,
+  "exact_scale_and_reserved_endpoint_checks": 22350,
+  "concrete_payload_probes": 32,
+  "adjacent_value_pairs_checked": 65278,
+  "rows": {
+    "131072": {
+      "bits": 527479859,
+      "MiB": "62.88049924373626709",
+      "percent": "98.250780068337917328",
+      "fractional_part": "0.69719156441074302697",
+      "interval_ceiling_verified": true
+    },
+    "524288": {
+      "bits": 2108868139,
+      "MiB": "251.39667260646820068",
+      "percent": "98.201825236901640892",
+      "fractional_part": "0.64492883273482017681",
+      "interval_ceiling_verified": true
+    },
+    "1048576": {
+      "bits": 4216680341,
+      "MiB": "502.66746771335601807",
+      "percent": "98.177239787764847279",
+      "fractional_part": "0.20626137667739749427",
+      "interval_ceiling_verified": true
+    }
+  },
+  "R3_new_claim": false,
+  "novelty_audit": "pending for Theorem 11",
+  "scope": "Exact-dyadic checks and interval ceiling verification; no simulated real-exact softmax or GPU tests."
+}
+===== python verify_v013.py  (exit 0)
+{
+ "energy_barrier": {
+  "rho_V": "2^-10",
+  "M_V": "255/256",
+  "gap": "175/8=21.875",
+  "needed": 21.483647744362397,
+  "ball_vol_log2": 103.86699266957525,
+  "GV": "18397512",
+  "log2_GV": 24.133007339843825,
+  "total_bound_bits": 1079544407,
+  "total_MiB": 128.69172179698944,
+  "value_MiB": 128
+ },
+ "r2_potential": {
+  "g_threshold": 196.15673819914338,
+  "E230_unscaled": {
+   "E": 230,
+   "min_inband": "1024",
+   "min_cross": "512",
+   "effective_margin": 512.0,
+   "existential_bits": 4086842669,
+   "existential_pct": 95.15422091353685,
+   "lift_bits": 4057525505,
+   "lift_pct": 94.47162749711424
+  },
+  "E227_scaled_x8": {
+   "E": 227,
+   "min_inband": "8192",
+   "min_cross": "4096",
+   "effective_margin": 362.03867196751236,
+   "existential_bits": 4084320237,
+   "existential_pct": 95.09549096692353,
+   "lift_bits": 4055062658,
+   "lift_pct": 94.41428487189114
+  }
+ },
+ "r3_guarded": {
+  "min_cross": 213504,
+  "min_inband": "1024",
+  "gamma127": 7.5698471886273e-06,
+  "gap_lower": 140730.83294199608,
+  "bits": 3889078066,
+  "pct": 90.54965493269265
+ },
+ "checks_passed": 39,
+ "checks_total": 39
+}
+===== python verify_v014.py  (exit 0)
+verify_v014: 61/61 checks passed
+===== python REFERENCE_R3.py  (exit 0)
+2^100*2^100 in FP32 -> inf
+2^-100*2^-100 in FP32 -> 0.0

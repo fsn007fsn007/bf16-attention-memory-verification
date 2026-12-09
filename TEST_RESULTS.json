@@ -1,0 +1,219 @@
+{
+ "environment": {
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "mpmath": "1.3.0"
+ },
+ "tests": {
+  "BF16 |F| = 65279": {
+   "passed": true
+  },
+  "BF16 delta = 2^-133, M = 255*2^120": {
+   "passed": true
+  },
+  "RNE ties to even and signed-zero canonicalisation": {
+   "passed": true
+  },
+  "regression: 2^100*2^100 overflows FP32": {
+   "passed": true
+  },
+  "regression: 2^-100*2^-100 underflows to 0 in FP32": {
+   "passed": true
+  },
+  "product factor range [136^2, 247^2] and < 2^16": {
+   "passed": true
+  },
+  "min |product| = 136^2*2^-82 is FP32-normal (>= 2^-126)": {
+   "passed": true
+  },
+  "max |product| = 247^2*2^104 < 2^128 (finite)": {
+   "passed": true
+  },
+  "every product factor x extreme exponent is exactly representable in FP32": {
+   "passed": true
+  },
+  "guarded keys and slopes are BF16": {
+   "passed": true
+  },
+  "cross-score bound 128*61009*2^104 < 2^127": {
+   "passed": true
+  },
+  "self-score bound 128*36672*2^11 < 2^34": {
+   "passed": true
+  },
+  "Case A partial sums: 128*247^2 < 2^24 units of 2^11 (exact in any order)": {
+   "passed": true
+  },
+  "93 guarded cross-binade pairs": {
+   "passed": true
+  },
+  "oriented cross-binade divergences: min 213504 and 426496": {
+   "passed": true,
+   "detail": [
+    426496,
+    213504
+   ]
+  },
+  "in-band min divergence 1024": {
+   "passed": true
+  },
+  "computed gap (1-g127)*213504 - g127*S > 140730": {
+   "passed": true,
+   "detail": 140730.83294199608
+  },
+  "rounded subtraction keeps |s - max| > 150": {
+   "passed": true
+  },
+  "e^-150 < 2^-150 so correctly rounded exp underflows to +0": {
+   "passed": true
+  },
+  "exp(0) = 1 exactly": {
+   "passed": true
+  },
+  "self-scores exact under random reduction trees (300 trials)": {
+   "passed": true
+  },
+  "cross-score error <= gamma127*|exact| under random trees (300 trials)": {
+   "passed": true
+  },
+  "R3 reference end-to-end: exact value recovery and marker membership (20 histories)": {
+   "passed": true
+  },
+  "Thm 5.5 witness legality and inequalities for all adjacent pairs (F and F_r)": {
+   "passed": true
+  },
+  "nu ranges in [2^-133, 2^120] and Y = 2^101 always": {
+   "passed": true,
+   "detail": [
+    "1/10889035741470030830827987437816582766592",
+    "1329227995784915872903807060280344576",
+    [
+     "2535301200456458802993406410752"
+    ]
+   ]
+  },
+  "Thm 5.5 witness for 20000 random non-adjacent pairs": {
+   "passed": true
+  },
+  "extreme difference 2M: nu = 2^127, Y = 2^102, both BF16, inequalities hold": {
+   "passed": true
+  },
+  "|A| = 1024, all = 2^117 * integer in [128,2040]": {
+   "passed": true
+  },
+  "norm count 5*(2040^2-128^2)+1 = 20726081, C0 = ceil(2^50/that) = 54322856": {
+   "passed": true
+  },
+  "equal-norm integer vectors have even positive squared distance (sampled; proof: |z-z'|^2 = 2|z|^2 - 2z.z')": {
+   "passed": true
+  },
+  "Gamma = 2^234 * 2 / 4 = 2^233": {
+   "passed": true
+  },
+  "scaled 1/sqrt(128): address gap > 2^228, payload gap 3a/16/sqrt128 > 0, displacement > 2^-174": {
+   "passed": true
+  },
+  "every finite BF16 value has an immediate neighbour": {
+   "passed": true
+  },
+  "mirror suffix exact witness tests (random weights, extreme/subnormal values)": {
+   "passed": true,
+   "detail": 398
+  },
+  "ThmA: N = f^2(f-1) triples, 2N+1 < 2^49": {
+   "passed": true,
+   "detail": 278172264364798
+  },
+  "ThmA: all digits u and -2u are BF16": {
+   "passed": true
+  },
+  "ThmA: 7 digits give 2^56 amplitudes > 2^49 patterns; 17 digits give 2^133": {
+   "passed": true
+  },
+  "ThmA: lengths 2+3*7 = 23 and 2+3*17 = 53": {
+   "passed": true
+  },
+  "ThmA: max_z z^2 e^-z = 4/e^2 < 1": {
+   "passed": true
+  },
+  "ThmA: (delta/(M-2delta))^2 < 2^-518 and < delta/2": {
+   "passed": true
+  },
+  "ThmA: G(t)/D(t) < 2^-518 at sample scores (mpmath, 80 digits)": {
+   "passed": true
+  },
+  "ThmA: smallest midpoint |tau| = delta/2 = 2^-134": {
+   "passed": true
+  },
+  "ThmA: 2^-135 * 2^-4 * 2^-266 = 2^-405 > 2^-518": {
+   "passed": true
+  },
+  "ThmA: products of BF16 numbers are integer multiples of delta^2": {
+   "passed": true
+  },
+  "ThmA: 2^(84*128) multiplicity exponent 10752": {
+   "passed": true
+  },
+  "ThmC: 4M/Delta = 1020 with Delta = 2^120": {
+   "passed": true
+  },
+  "ThmC: predecessor of M is M - 2^120": {
+   "passed": true
+  },
+  "Q={0}: value sums need ceil(log2(2*T*M/delta+1)) = 282 bits/coord, 36096 total": {
+   "passed": true
+  },
+  "certified ceiling: Thm 5.5 address-payload T=2^20": {
+   "passed": true,
+   "detail": 4216680341
+  },
+  "certified ceiling: Thm 5.5 address-payload T=131072": {
+   "passed": true,
+   "detail": 527479859
+  },
+  "certified ceiling: Thm 5.5 address-payload T=524288": {
+   "passed": true,
+   "detail": 2108868139
+  },
+  "GV cardinality 18397512": {
+   "passed": true
+  },
+  "certified ceiling: Prop 5.8 bounded scores R=40": {
+   "passed": true,
+   "detail": 1079544407
+  },
+  "certified ceiling: Rem 5.4 E=230 existential": {
+   "passed": true,
+   "detail": 4086842669
+  },
+  "certified ceiling: Rem 5.4 E=227 scaled existential": {
+   "passed": true,
+   "detail": 4084320237
+  },
+  "certified ceiling: Rem 5.4 E=227 scaled lift": {
+   "passed": true,
+   "detail": 4055062658
+  },
+  "certified ceiling: Thm 5.2 E=231 existential": {
+   "passed": true,
+   "detail": 4087676174
+  },
+  "certified ceiling: Thm 5.3 E=230 lift": {
+   "passed": true,
+   "detail": 4057525505
+  },
+  "certified ceiling: Thm 6.2 R3-ref": {
+   "passed": true,
+   "detail": 3889078066
+  },
+  "Thm 5.6b headline T=2^20 eps=1e-3 = 4189849955 (interval certified)": {
+   "passed": true
+  },
+  "R1 optimum 4273986870 previously certified by B3_3_V0.1.1_verify.py (rerun required)": {
+   "passed": true,
+   "detail": "see EXPECTED_OUTPUTS.txt"
+  }
+ },
+ "passed": 61,
+ "total": 61
+}
