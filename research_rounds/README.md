@@ -30,3 +30,10 @@ python B3_3_sumset_stability_check.py --recompute --cross-check
 Do not run `B3_3_sumset_interval_automaton.py` or `B3_3_sumset_interval_automaton_v1.py` by hand first. Each one overwrites `B3_3_sumset_interval_results.json` with a shorter run, and the stability check then fails. The sumset scripts import each other, so run them without `-I`.
 
 Results of the audit run (9 Dec 2026): all 23 scripts exit with code 0, including the full stability check with every PASS.
+
+## Round 5 (adaptive cold caps)
+
+- `handoff_round5/`: the Round 5 package, unchanged. The `exploratory/` folder in it uses floating point and grids; it is **not** a proof dependency.
+- `independent/my_r5.py`: an independent recount that reproduces every certified number:
+  - the refined family: 18,679,755 ordered triples, 352 cold-alphabet sizes, 4,268,271,607 bits;
+  - the conservative family: 4,268,246,974 bits, randomized 4,221,726,421 bits, 860 feasible sums, 960 feasible magnitudes.

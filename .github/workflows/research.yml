@@ -23,3 +23,8 @@ jobs:
       - name: sumset certificate
         working-directory: research_rounds/handoff
         run: python -W ignore B3_3_sumset_stability_check.py --recompute --cross-check | tail -5
+      - name: round 5 verifiers
+        working-directory: research_rounds/handoff_round5
+        run: |
+          set -e
+          for f in B3_3_round5_verify.py B3_3_round5_refined_verify.py B3_3_round5_randomized.py; do echo "== $f"; python -W ignore $f | tail -3; done
