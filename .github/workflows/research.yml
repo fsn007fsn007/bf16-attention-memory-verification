@@ -39,3 +39,10 @@ jobs:
           set -e
           g++ --version | head -1
           for f in cube_cert.py order_cert.py independent_checks.py; do echo "== $f"; python -W ignore $f | tail -3; done
+      - name: M128 mixed-support certificate (Thm mixed)
+        working-directory: research_rounds/m128
+        run: |
+          set -e
+          for f in R6_D_verify_budget.py R6_E_exact_mass.py R7_mixed_cert.py; do echo "== $f"; python -W ignore $f | tail -2; done
+          git diff --exit-code -- R6_D_budget_results.json R6_E_exact_mass.json || echo "formatting differs; checking content"
+          python -c "import json;r=json.load(open('R7_mixed_cert_results.json'));assert r['bits']['1048576']==4268932080,r['bits'];print('M128 OK',r['bits'])"

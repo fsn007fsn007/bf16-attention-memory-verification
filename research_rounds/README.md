@@ -49,4 +49,10 @@ Results of the audit run (9 Dec 2026): all 23 scripts exit with code 0, includin
   - joint bits 4,014,699,185 (93.4745%);
   - the midpoint representative 0x2e2c8000 / 0x21c0000b.
 - `independent/my_d34_grid.py`: a non-certified grid check of D3 and D4 that lands inside the certified enclosures.
-- `conditional_r6_r7/`: the R6-C/D/E and R7 session files. **Not used in the paper.** The R6-D figure (4,268,862,786 bits) depends on a local-exposure lemma that has not been proved, and R6-E is a projection. Nothing in this folder runs in CI.
+- `conditional_r6_r7/`: the R6-C/D/E and R7 session files, kept for the record. R6-D (4,268,862,786 bits) is now covered by the local-exposure theorem; R6-E remains a projection only.
+
+## M128 (local exposure, mixed 3-hot/4-hot supports): Theorems exposure and mixed
+
+- `m128/`: the certificate scripts and their inputs. CI reruns `R6_D_verify_budget.py`, `R6_E_exact_mass.py` and `R7_mixed_cert.py`, then asserts 4,268,932,080 bits at T = 2^20. The rerun on 9 Dec 2026 matched the supplied JSON field for field.
+- `independent/my_m128.py`: an independent recomputation of the bit counts from the certified fractions (F_lower, a_upper), using an exact product sum. It gives 4,268,932,081 at 1M, so the certificate is about 1 bit conservative.
+- `R7_1M_Theoretical_Arms.md` and `R7_Grand_Challenge_Gemini_Claude.md` describe the M127 partition-function branch. It is **open** and not used in the paper.
