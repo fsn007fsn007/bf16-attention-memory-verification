@@ -59,4 +59,4 @@ If you use this code, please cite the paper and this repository:
 
 > Fahad Alasmari. "Exact and Near-Exact Memory Bounds for BF16 Softmax Attention under Rounded Observation." Preprint V0.2.0, December 2026. Code: https://github.com/fsn007fsn007/bf16-attention-memory-verification
 
-A Zenodo DOI will be added on release. Machine-readable metadata is in `CITATION.cff`.
+Paper DOI: [10.5281/zenodo.25025802](https://doi.org/10.5281/zenodo.25025802). Machine-readable metadata is in `CITATION.cff`.
